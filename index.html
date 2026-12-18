@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Position Your Business: a free workshop</title>
+<meta name="description" content="A free ten minute workshop. Leave with a clear value proposition, a one line positioning statement and a reputation checklist for your business.">
+<link rel="canonical" href="https://builditfast.github.io/position-your-business/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Position Your Business: a free workshop">
+<meta property="og:description" content="Answer a few questions. In about ten minutes you can say what your business does in one clear sentence.">
+<meta property="og:url" content="https://builditfast.github.io/position-your-business/">
+<meta property="og:image" content="https://builditfast.github.io/position-your-business/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --paper:#EEF1F0;
+  --card:#FFFFFF;
+  --ink:#17222B;
+  --muted:#53606A;
+  --rule:#C9D2D5;
+  --rule-soft:#E0E6E8;
+  --field:#7C8B93;
+  --accent:#0B5F59;
+  --accent-deep:#084842;
+  --accent-soft:#DFEEEB;
+  --mark:#FBDD6B;
+  --warn:#8F3A07;
+  --warn-soft:#FBEBDD;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif",Georgia,serif;
+  --sans:"Avenir Next","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --r:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.15;margin:0;letter-spacing:-.01em}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:var(--r);z-index:50}
+.skip:focus{top:12px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+svg.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em}
+
+/* chrome: header + progress */
+.chrome{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.05rem}
+.brand svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.linkbtn{background:none;border:0;padding:.5rem .25rem;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;min-height:44px}
+.linkbtn:hover{color:var(--accent)}
+.progress{padding-bottom:12px}
+.progress ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.pstep{width:100%;display:flex;align-items:center;gap:10px;background:transparent;border:0;border-top:3px solid var(--rule);padding:8px 0 0;text-align:left;min-height:44px}
+.pstep .n{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--field);font-size:.8rem;font-weight:700;color:var(--muted);background:#fff}
+.pstep .lbl{display:none;font-weight:600;font-size:.95rem;color:var(--muted)}
+.pstep.done{border-top-color:var(--accent)}
+.pstep.done .n{background:var(--accent);border-color:var(--accent);color:#fff}
+.pstep.cur{border-top-color:var(--ink)}
+.pstep.cur .n{background:var(--ink);border-color:var(--ink);color:#fff}
+.pstep.cur .lbl{color:var(--ink)}
+.pstep.done.cur{border-top-color:var(--ink)}
+.ptext{font-size:.9rem;color:var(--muted);margin-top:6px}
+.ptext strong{color:var(--ink)}
+@media(min-width:760px){
+  .pstep .lbl{display:inline}
+  .ptext{display:none}
+}
+
+/* shared blocks */
+main{padding:clamp(28px,5vw,56px) 0 72px;outline:none}
+.view-title{font-size:clamp(1.9rem,4.2vw,2.8rem);max-width:22ch}
+.lead{font-size:1.15rem;color:var(--muted);max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.35rem;border-radius:var(--r);border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-weight:600;text-decoration:none}
+.btn:hover{background:var(--accent-soft)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+.btn.small{min-height:40px;padding:.4rem .9rem;font-size:.95rem}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.btn[disabled]:hover{background:#fff}
+.stepnav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:44px;padding-top:24px;border-top:1px solid var(--rule)}
+.note{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 16px;margin-top:22px;max-width:62ch}
+.note b{font-weight:700}
+
+/* opening */
+.intro-grid{display:grid;gap:36px}
+.intro h1{font-size:clamp(2.3rem,6vw,4.1rem);max-width:15ch;letter-spacing:-.02em}
+.intro .lead{font-size:1.2rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.cta-row .fine{color:var(--muted);font-size:.95rem}
+.specimen{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:clamp(22px,3.5vw,38px)}
+.specimen p{font-family:var(--serif);font-size:clamp(1.3rem,2.3vw,1.7rem);line-height:1.75}
+.chip{background:linear-gradient(transparent 58%,var(--mark) 58%) no-repeat left top/100% 100%;padding:0 2px}
+.specimen figcaption{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule-soft);color:var(--muted);font-size:.95rem;line-height:1.5}
+@media(prefers-reduced-motion:no-preference){
+  .chip{background-size:0 100%;animation:fill .6s ease-out forwards}
+  .chip:nth-of-type(1){animation-delay:.1s}
+  .chip:nth-of-type(2){animation-delay:.3s}
+  .chip:nth-of-type(3){animation-delay:.5s}
+  .chip:nth-of-type(4){animation-delay:.7s}
+  .chip:nth-of-type(5){animation-delay:.9s}
+  @keyframes fill{to{background-size:100% 100%}}
+}
+.points{list-style:none;padding:0;margin:44px 0 0;display:grid;gap:18px}
+.points li{display:flex;gap:14px;align-items:flex-start}
+.points svg{width:26px;height:26px;color:var(--accent);margin-top:2px}
+.points b{display:block;font-family:var(--serif);font-size:1.15rem}
+.points span{color:var(--muted);font-size:.98rem}
+.how{margin-top:48px;padding-top:28px;border-top:1px solid var(--rule)}
+.how h2{font-size:1.4rem}
+.how ol{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:0;counter-reset:s}
+.how li{display:grid;align-content:start;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--rule-soft)}
+.how li::before{counter-increment:s;content:counter(s);grid-row:span 2;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:.9rem}
+.how li b{font-family:var(--serif);font-size:1.1rem}
+.how li span{color:var(--muted);font-size:.97rem}
+@media(min-width:900px){
+  .intro-grid{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+  .points{grid-template-columns:repeat(3,1fr);gap:32px}
+  .how ol{grid-template-columns:repeat(4,1fr);gap:28px}
+  .how li{grid-template-columns:1fr;border-bottom:0;border-top:3px solid var(--ink);padding:14px 0 0}
+  .how li::before{grid-row:auto;background:none;color:var(--ink);width:auto;height:auto;display:block;font-family:var(--serif);font-size:1.6rem;place-items:unset}
+}
+
+/* step 1 */
+.tgrid{display:grid;gap:12px;margin-top:28px}
+.tcard{position:relative;display:block}
+.tcard input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tbody{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start;padding:16px;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);height:100%}
+.tbody svg.big{width:34px;height:34px;color:var(--accent);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;grid-row:span 2}
+.tbody b{font-family:var(--serif);font-size:1.2rem;line-height:1.2;display:flex;justify-content:space-between;gap:8px}
+.tbody .tick{display:none;color:#fff;background:var(--accent);border-radius:50%;width:22px;height:22px;padding:3px;flex:none}
+.tbody span.d{color:var(--muted);font-size:.97rem;line-height:1.45}
+.tcard:hover .tbody{border-color:var(--field)}
+.tcard input:checked + .tbody{border-color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent);background:var(--accent-soft)}
+.tcard input:checked + .tbody .tick{display:block}
+.tcard input:focus-visible + .tbody{outline:3px solid var(--ink);outline-offset:3px}
+@media(min-width:640px){.tgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.tgrid{grid-template-columns:repeat(3,1fr)}}
+.namebox{margin-top:36px;max-width:520px}
+
+/* fields */
+label.fl,.fl{display:block;font-weight:700;font-size:1.05rem}
+.hintline{color:var(--muted);font-size:.95rem;margin-top:3px}
+input[type=text],textarea{display:block;width:100%;margin-top:10px;padding:.7rem .85rem;border:1.5px solid var(--field);border-radius:var(--r);background:#fff;line-height:1.45}
+textarea{resize:vertical;min-height:5.2rem}
+textarea.short,#f-price,#f-offer{min-height:3.6rem}
+input[type=text]:focus,textarea:focus{border-color:var(--ink)}
+.fb{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;min-height:1.4rem}
+.fb li{display:flex;gap:8px;align-items:flex-start;font-size:.93rem;line-height:1.4;padding:6px 10px;border-radius:var(--r)}
+.fb li svg{margin-top:.12em}
+.fb .warn{background:var(--warn-soft);color:var(--warn)}
+.fb .ok{background:var(--accent-soft);color:var(--accent-deep)}
+.fb .hint{color:var(--muted);padding-left:0}
+.row{display:grid;gap:20px;padding:30px 0;border-top:1px solid var(--rule)}
+.rows{margin-top:18px}
+.rows .row:first-child{border-top:0}
+.guide{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:16px 18px;align-self:start;display:grid;gap:12px;font-size:.96rem}
+.guide h3{font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:0}
+.gx{border-left:3px solid var(--rule);padding:2px 0 2px 12px}
+.gx.strong{border-left-color:var(--accent)}
+.gx .tag{display:block;font-weight:700;font-size:.88rem;margin-bottom:2px}
+.gx.weak .tag{color:var(--warn)}
+.gx.strong .tag{color:var(--accent-deep)}
+.gx ul{margin:2px 0 0;padding-left:1.1em}
+.gx.weak p,.gx.weak li{color:var(--muted)}
+.why-line{display:flex;gap:8px;color:var(--ink);border-top:1px solid var(--rule-soft);padding-top:10px}
+.why-line svg{margin-top:.2em;color:var(--accent)}
+@media(min-width:900px){.row{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}}
+.proofrow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start;margin-top:12px}
+.proofrow label{grid-column:1/-1;font-weight:600;font-size:.95rem;margin-bottom:-4px}
+.proofrow textarea{margin-top:0}
+.proofrow .fb{grid-column:1/-1;margin-top:0}
+.proofrow .fb:empty{display:none}
+.rm{min-height:46px;padding:0 .8rem;background:#fff;border:1.5px solid var(--field);border-radius:var(--r);display:inline-flex;align-items:center;gap:6px;font-size:.92rem}
+.rm:hover{border-color:var(--ink)}
+.addrow{margin-top:14px}
+.tipbox{margin-top:22px;max-width:62ch;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:14px 16px;display:flex;gap:12px}
+.tipbox svg{color:var(--warn);margin-top:.2em}
+
+/* step 4 */
+.res-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px;margin:18px 0 0;font-size:.95rem}
+.res-links span{color:var(--muted);flex-basis:100%}
+@media(min-width:760px){.res-links span{flex-basis:auto}}
+.res{max-width:none}
+.demo-note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+.res .doc.sentence,.res .headline,.res .subline,.res .doc,.res .req p,.res .skillnote{max-width:62ch}
+.res .doc.sentence{max-width:34em}
+.res .headline{max-width:24em}
+.sheet{margin-top:30px;background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--accent);border-radius:var(--r);padding:clamp(20px,4vw,44px)}
+.sheet h2{font-size:1.6rem}
+.sheet .sub{color:var(--muted);margin-top:6px;max-width:60ch;font-size:.97rem}
+.vp{padding:26px 0;border-top:1px solid var(--rule-soft)}
+.sheet h2 + .sub + .vp{margin-top:20px}
+.vphead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.vphead h3{font-size:1.15rem;font-family:var(--sans);font-weight:700;letter-spacing:0}
+.doc{font-family:var(--serif);line-height:1.6;margin-top:12px}
+.doc.sentence{font-size:clamp(1.2rem,2.4vw,1.5rem)}
+.doc .u{background:linear-gradient(transparent 58%,var(--mark) 58%);padding:0 1px}
+.doc.plain .u{background:none}
+.headline{font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.2;margin-top:12px;letter-spacing:-.015em}
+.subline{font-family:var(--serif);font-size:1.15rem;line-height:1.55;color:var(--muted);margin-top:8px}
+.miss{display:inline;background:var(--warn-soft);color:var(--warn);border:1px dashed var(--warn);border-radius:3px;padding:0 6px;font-family:var(--sans);font-size:.82em;font-weight:600}
+button.miss{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.legend{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.legend i{font-style:normal;background:linear-gradient(transparent 58%,var(--mark) 58%);padding:0 3px;color:var(--ink)}
+.count{margin-top:10px;font-size:.92rem;color:var(--muted)}
+.count.over{color:var(--warn);font-weight:700}
+table.cmp{width:100%;border-collapse:collapse;margin-top:16px;font-size:1rem}
+table.cmp th,table.cmp td{text-align:left;vertical-align:top;padding:14px 12px 14px 0;border-top:1px solid var(--rule)}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:1px solid var(--rule)}
+table.cmp th{width:26%;font-family:var(--sans);font-weight:700;font-size:.95rem}
+table.cmp td{font-family:var(--serif);font-size:1.08rem;line-height:1.55}
+table.cmp ul{margin:0;padding-left:1.1em}
+@media(max-width:560px){
+  table.cmp,table.cmp tbody,table.cmp tr,table.cmp th,table.cmp td{display:block;width:100%}
+  table.cmp th{border-top:1px solid var(--rule);padding-bottom:2px}
+  table.cmp td{border-top:0;padding-top:0}
+  table.cmp tr:last-child th{border-bottom:0}
+}
+.score{display:grid;gap:20px;margin-top:16px}
+.scorenum{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.scorenum b{font-family:var(--serif);font-size:4rem;line-height:1;letter-spacing:-.03em}
+.scorenum span{color:var(--muted)}
+.scorenum em{font-style:normal;font-weight:700;color:var(--accent-deep);background:var(--accent-soft);padding:2px 10px;border-radius:99px;font-size:.92rem}
+.meter{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:12px;max-width:420px}
+.meter i{height:12px;border-radius:2px;background:repeating-linear-gradient(135deg,var(--rule-soft) 0 4px,#fff 4px 8px);border:1px solid var(--rule)}
+.meter i.on{background:var(--accent);border-color:var(--accent)}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.checks li{display:grid;grid-template-columns:28px 1fr;gap:2px 10px;padding:12px 0;border-top:1px solid var(--rule-soft)}
+.checks li svg{width:22px;height:22px;margin-top:1px;grid-row:span 2}
+.checks li.pass svg{color:var(--accent)}
+.checks li.fail svg{color:var(--warn)}
+.checks b{font-weight:700}
+.checks .st{font-weight:700;font-size:.85rem;margin-left:6px;padding:1px 8px;border-radius:99px}
+.checks li.pass .st{background:var(--accent-soft);color:var(--accent-deep)}
+.checks li.fail .st{background:var(--warn-soft);color:var(--warn)}
+.checks span.t{color:var(--muted);font-size:.97rem}
+@media(min-width:760px){.score{grid-template-columns:240px 1fr;gap:40px}}
+.block{margin-top:56px}
+.block h2{font-size:1.7rem}
+.block .sub{color:var(--muted);max-width:62ch;margin-top:8px}
+.checklist{list-style:none;margin:22px 0 0;padding:0;border:1px solid var(--rule);border-radius:var(--r);background:var(--card)}
+.checklist li{border-top:1px solid var(--rule-soft)}
+.checklist li:first-child{border-top:0}
+.checklist label{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 16px;cursor:pointer;align-items:start}
+.checklist input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--accent)}
+.checklist input:checked + span{color:var(--muted)}
+.progressline{margin-top:12px;font-size:.95rem;color:var(--muted)}
+.steps3{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;counter-reset:q}
+.steps3 li{counter-increment:q;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.steps3 li::before{content:counter(q);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:.9rem}
+.reqs{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.req{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:14px 16px}
+.req h3{font-family:var(--sans);font-size:.98rem;font-weight:700;letter-spacing:0;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.req p{margin-top:8px;font-family:var(--serif);font-size:1.02rem;line-height:1.55}
+.skillnote{margin-top:26px;padding:16px 18px;background:var(--accent-soft);border-radius:var(--r);max-width:70ch}
+.dl-row{margin-top:20px}
+.printrow{margin-top:56px;padding-top:24px;border-top:1px solid var(--rule);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.printrow p{color:var(--muted);max-width:50ch}
+
+footer.foot{border-top:1px solid var(--rule);padding:22px 0 40px;color:var(--muted);font-size:.93rem}
+
+/* dialog */
+dialog{border:1.5px solid var(--ink);border-radius:var(--r);padding:26px;max-width:min(440px,calc(100vw - 32px));background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(23,34,43,.55)}
+dialog h2{font-size:1.4rem}
+dialog p{margin-top:10px;color:var(--muted)}
+dialog .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+/* print */
+#printSheet{display:none}
+@media print{
+  @page{margin:16mm}
+  body{background:#fff;font-size:10.5pt}
+  body>*:not(#printSheet){display:none!important}
+  #printSheet{display:block;color:#000;font-family:var(--serif)}
+  #printSheet h1{font-size:20pt;margin:0 0 2pt}
+  #printSheet .pmeta{font-family:var(--sans);font-size:9pt;color:#444;margin-bottom:10pt}
+  #printSheet h2{font-family:var(--sans);font-size:10pt;margin:11pt 0 3pt;border-top:1px solid #999;padding-top:6pt}
+  #printSheet p{line-height:1.45;margin:0}
+  #printSheet .ph{font-size:15pt;font-weight:700;line-height:1.25}
+  #printSheet table{width:100%;border-collapse:collapse;font-size:10pt}
+  #printSheet th,#printSheet td{text-align:left;vertical-align:top;padding:4pt 8pt 4pt 0;border-top:1px solid #bbb}
+  #printSheet th{width:24%;font-family:var(--sans);font-size:9pt}
+  #printSheet ul{margin:0;padding-left:14pt}
+  #printSheet li{margin:0}
+  #printSheet .pcheck{font-family:var(--sans);font-size:9pt}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the workshop</a>
+
+<div class="chrome" id="chrome">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h10l4 4v14H5z"/><path d="M9 12h6M9 16h4"/></svg>
+        <span>Position Your Business</span>
+      </div>
+      <button type="button" class="linkbtn" id="resetBtn">Start over</button>
+    </div>
+    <nav class="progress" id="progress" aria-label="Progress" hidden>
+      <ol id="progressList"></ol>
+      <p class="ptext" id="ptext"></p>
+    </nav>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+<div class="wrap">
+
+  <!-- Opening -->
+  <section class="step intro" id="s0" data-step="0" aria-labelledby="t0">
+    <div class="intro-grid">
+      <div>
+        <h1 id="t0" class="view-title">Say what your business does so a stranger gets it in one read.</h1>
+        <p class="lead">In about ten minutes you leave with a clear value proposition, a one line positioning statement and a reputation checklist for your business.</p>
+        <div class="cta-row">
+          <button type="button" class="btn primary" data-go="1">Start the workshop</button>
+          <span class="fine">Four short steps. Go back any time.</span>
+        </div>
+      </div>
+      <figure class="specimen" style="margin:0">
+        <p>For <span class="chip">one kind of buyer</span> when <span class="chip">the moment they start looking</span>, <span class="chip">your business</span> is <span class="chip">what you sell</span> that <span class="chip">why they pick you</span>.</p>
+        <figcaption>This is the sentence you will build. Every blank gets filled with your own words, not ours.</figcaption>
+      </figure>
+    </div>
+
+    <ul class="points">
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/><path d="M4 4l16 16"/></svg><div><b>No sign-up</b><span>No account, no email, no card. Just open and start.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><div><b>Nothing leaves this device</b><span>Your answers are saved in this browser only. Nobody else sees them.</span></div></li>
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9.5h18M6.5 7.3h.01M9 7.3h.01"/></svg><div><b>Nothing to install</b><span>It runs right here in your browser, on a phone or a computer.</span></div></li>
+    </ul>
+
+    <div class="how">
+      <h2>How it works</h2>
+      <ol>
+        <li><b>Pick your kind of business</b><span>The examples and tips change to fit it.</span></li>
+        <li><b>Say who buys, and when</b><span>One real person, one real moment.</span></li>
+        <li><b>Say what you offer, and why you</b><span>Price, the difference and your proof.</span></li>
+        <li><b>Get your positioning</b><span>Three lengths of text, a score and a checklist.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Step 1 -->
+  <section class="step" id="s1" data-step="1" aria-labelledby="t1" hidden>
+    <h1 class="view-title" id="t1" tabindex="-1">What kind of business is it?</h1>
+    <p class="lead">Pick the one that fits best. Your choice sets the examples, tips and checklist in the next steps.</p>
+    <fieldset style="border:0;padding:0;margin:0">
+      <legend class="sr">Business type</legend>
+      <div class="tgrid" id="tgrid"></div>
+    </fieldset>
+    <div class="tipbox" id="mistake1" hidden></div>
+    <div class="namebox">
+      <label class="fl" for="f-name">Business name</label>
+      <p class="hintline">The name customers know you by. You can change it later.</p>
+      <input type="text" id="f-name" autocomplete="off" data-key="name" placeholder="For example: Dana's Mobile Dog Grooming">
+    </div>
+    <div class="stepnav">
+      <button type="button" class="btn" data-go="0">Back</button>
+      <button type="button" class="btn primary" data-go="2">Continue to who buys</button>
+    </div>
+  </section>
+
+  <!-- Step 2 -->
+  <section class="step" id="s2" data-step="2" aria-labelledby="t2" hidden>
+    <h1 class="view-title" id="t2" tabindex="-1">Who buys, and when</h1>
+    <p class="lead">Three short answers. Write the way you would tell a friend. Use real details, not categories.</p>
+    <div class="rows" id="rows2"></div>
+    <div class="stepnav">
+      <button type="button" class="btn" data-go="1">Back</button>
+      <button type="button" class="btn primary" data-go="3">Continue to what you offer</button>
+    </div>
+  </section>
+
+  <!-- Step 3 -->
+  <section class="step" id="s3" data-step="3" aria-labelledby="t3" hidden>
+    <h1 class="view-title" id="t3" tabindex="-1">What you offer, and why you</h1>
+    <p class="lead">Say what you sell, what it costs and why people pick you over what they do today.</p>
+    <div class="rows" id="rows3"></div>
+    <div class="stepnav">
+      <button type="button" class="btn" data-go="2">Back</button>
+      <button type="button" class="btn primary" data-go="4">See my positioning</button>
+    </div>
+  </section>
+
+  <!-- Step 4 -->
+  <section class="step" id="s4" data-step="4" aria-labelledby="t4" hidden>
+    <h1 class="view-title" id="t4" tabindex="-1">Your positioning</h1>
+    <p class="lead">Built only from your own words. A gap means an answer is missing, and the gap links back to it.</p>
+    <p class="res-links"><span>Change an answer:</span>
+      <button type="button" class="linkbtn" data-go="1">Business type and name</button>
+      <button type="button" class="linkbtn" data-go="2">Who buys and when</button>
+      <button type="button" class="linkbtn" data-go="3">What you offer and why you</button>
+    </p>
+    <div class="res" id="results"></div>
+    <div class="stepnav">
+      <button type="button" class="btn" data-go="3">Back</button>
+      <button type="button" class="btn" id="toTop">Back to the top</button>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer class="foot"><div class="wrap">Made by ET. Your answers stay on this device.</div></footer>
+
+<dialog id="resetDlg" aria-labelledby="rd-t">
+  <h2 id="rd-t">Start over?</h2>
+  <p>This clears every answer and every ticked item saved on this device. It cannot be undone.</p>
+  <div class="acts">
+    <button type="button" class="btn primary" id="rdYes">Yes, clear everything</button>
+    <button type="button" class="btn" id="rdNo">Keep my answers</button>
+  </div>
+</dialog>
+
+<div id="printSheet" aria-hidden="true"></div>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- icons ---------- */
+  var ICON = {
+    check: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    warn: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></svg>',
+    info: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></svg>',
+    cross: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>',
+    ok: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>',
+    plus: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>',
+    x: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    copy: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
+    download: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>',
+    print: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-2"/><rect x="7" y="14" width="10" height="6"/></svg>'
+  };
+  var TYPE_ICON = {
+    service: '<svg class="big" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 6a4 4 0 0 0-5.2 5L4 16.3a1.9 1.9 0 0 0 2.7 2.7L12 13.7a4 4 0 0 0 5-5.2l-2.5 2.5-2.3-.7-.7-2.3z"/></svg>',
+    venue: '<svg class="big" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 9L5 4h14l1.5 5M3.5 9h17M3.5 9c0 1.6 1.2 2.8 2.8 2.8S9 10.6 9 9c0 1.6 1.2 2.8 3 2.8S15 10.6 15 9c0 1.6 1.2 2.8 2.7 2.8S20.5 10.6 20.5 9M5.5 12v8h13v-8M10 20v-4.5h4V20"/></svg>',
+    shop: '<svg class="big" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>',
+    freelancer: '<svg class="big" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18M11 13v2h2v-2"/></svg>',
+    digital: '<svg class="big" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>',
+    software: '<svg class="big" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3M10 6h4"/></svg>'
+  };
+  var TICK = '<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+  /* ---------- content ---------- */
+  var TYPES = [
+    {
+      id: "service", name: "Local service",
+      desc: "Work done at the customer's home or nearby. A mobile dog groomer, a plumber, a driving tutor.",
+      channel: "your free map listing and the local neighbourhood groups",
+      channelShort: "my map listing and the local neighbourhood groups",
+      platform: "map listing",
+      ask: "call, message or book a slot",
+      mistake: "Stock photos and holiday greetings. Nobody picks a local service because of a “Happy Monday” post. Show a real job from this week instead.",
+      rep: [
+        "Ask your last five happy customers for a review, and make sure they are from people in your own town.",
+        "Show real photos of real jobs, not stock photos. Add the street or area when the customer agrees.",
+        "State a clear “from” price where people look: your listing, your website and your replies.",
+        "Answer every call and message fast, and say how fast: for example “within one hour in working hours”.",
+        "Show your licences, insurance and years in the area where customers can see them.",
+        "Name the area you cover in your listing and your bio, so nobody has to ask.",
+        "Replace greeting posts with one job from this week, with a photo and what it cost."
+      ],
+      ex: {
+        who: { weak: "Pet owners who want quality care for their dogs.", strong: "Working owners of large or nervous dogs around Elm Park.", why: "Local buyers choose someone who feels close and safe. A named kind of neighbour makes you feel both." },
+        moment: { weak: "When their dog needs grooming.", strong: "The coat is matted after a muddy week, relatives arrive on Saturday and the nearest salon is booked for three weeks.", why: "Customers call when something breaks or a date gets close. Name that event and your posts can meet it." },
+        instead: { weak: "Other groomers.", strong: "Driving 25 minutes to a salon and leaving the dog there for four hours, or trying clippers at home and giving up halfway.", why: "The real rival is often a habit, not a company. Naming it shows you know what the customer puts up with." },
+        offer: { weak: "Professional grooming solutions for your pet.", strong: "A full-service dog grooming van.", why: "Say what you do as a thing a neighbour could repeat to a friend." },
+        price: { weak: "Affordable prices.", strong: "From $60 for a small dog to $95 for a large one, about 90 minutes.", why: "A clear “from” price calms the fear of a bill that keeps growing." },
+        why: { weak: "We offer high quality, affordable service with a passion for animals.", strong: "Comes to your door, works on one dog at a time and books you in within 3 days.", why: "A number, a time or a place gives the buyer something to check. Adjectives give them nothing." },
+        proof: { weak: "Great reviews and happy customers.", strong: ["6 years grooming in Elm Park", "140 five-star reviews, all from neighbours", "“Biscuit used to shake at the salon. Now he sleeps in the van.” Priya, Oak Lane"], why: "Proof from people in the same town counts most, because it is easy to believe." }
+      }
+    },
+    {
+      id: "venue", name: "Local venue",
+      desc: "A place people walk into. A neighbourhood cafe, a gym, a small restaurant.",
+      channel: "Instagram or Facebook with real photos and short videos, plus your map listing kept up to date",
+      channelShort: "Instagram, with real photos from this week",
+      platform: "Instagram",
+      ask: "come on a named day or book a spot",
+      mistake: "Posting only the menu or the schedule. People come for a moment they can picture, so show the moment.",
+      rep: [
+        "Post photos taken this week, not last year. Fresh photos tell people you are open and busy.",
+        "Check that your opening hours are right today on your map listing and on every social profile.",
+        "Put the price next to the dish, class or product in every post that shows it.",
+        "Show what regulars order, or what a first visit looks like for someone who has never been.",
+        "Show how busy you get, and when it is quiet, so people can plan their visit.",
+        "Reply to every review on your map listing within two days, good or bad.",
+        "Show a moment people can picture, such as a table by the window, instead of only a menu."
+      ],
+      ex: {
+        who: { weak: "Anyone who loves good coffee.", strong: "Remote workers and freelancers within ten minutes of Mill Street.", why: "People choose where to go by picturing themselves there. A specific guest is easy to picture." },
+        moment: { weak: "When they want a coffee.", strong: "Their home desk feels flat by mid morning, they have a call at 2, and they want a seat with wifi and a window for three hours.", why: "Venues win on same-day decisions. Name the moment and you can show up inside it." },
+        instead: { weak: "Other cafes and chains.", strong: "Working from the kitchen table, or going to a chain where every seat is taken by noon and the wifi drops.", why: "Guests compare you with where they are now. Name what is wrong with that place or habit." },
+        offer: { weak: "Great coffee and a welcoming atmosphere.", strong: "A neighbourhood cafe and lunch counter.", why: "Describe the place in a way a friend could pass on in one breath." },
+        price: { weak: "Fair prices for everyone.", strong: "Filter coffee $3, lunch plate $9.", why: "People fear a bill that surprises them. Show the price of the thing in the picture." },
+        why: { weak: "We are passionate about quality and the best customer service.", strong: "Keeps a socket at every table, never rushes anyone off a seat and roasts its own beans every Tuesday.", why: "Specific things are easy to picture, and easy to repeat to a friend." },
+        proof: { weak: "Loved by the local community.", strong: ["Open since 2019 on Mill Street", "Quiet after 2 pm, sockets at every table", "4.8 stars from 310 map reviews"], why: "Fresh, checkable details help a stranger trust that the evening will not be wasted." }
+      }
+    },
+    {
+      id: "shop", name: "Online shop",
+      desc: "Physical products sold on a website or a marketplace. A handmade candle shop, a pet bed maker, a tea seller.",
+      channel: "the visual platform where your buyers already look (Instagram, TikTok or Pinterest), plus email for people who already bought",
+      channelShort: "Instagram, with real photos of the product in use",
+      platform: "Instagram",
+      ask: "buy one product through one link",
+      mistake: "Discount after discount. It teaches people to wait and says nothing about why the product is worth having.",
+      rep: [
+        "Put customer photos on the product page, not only your own studio photos.",
+        "Collect reviews that mention a specific use, such as “burned for 40 hours in a small kitchen”.",
+        "Give exact sizes and materials on every product page.",
+        "State delivery time and delivery cost plainly, before checkout.",
+        "Write your return rule in one simple sentence and put it near the buy button.",
+        "Show who is behind the shop with a real name, a real photo and where you pack the orders.",
+        "Give a reason to buy that is not a discount: who it suits, and by which date to order."
+      ],
+      ex: {
+        who: { weak: "Women who like nice things for their home.", strong: "Gift buyers with a housewarming or a birthday in the next two weeks.", why: "A buyer with a date and a reason is easier to write for than people who like nice things." },
+        moment: { weak: "When they want a gift.", strong: "A friend's housewarming is nine days away and they have scrolled past the same ten gift lists twice.", why: "Shop buyers wait for a reason: a gift date, a need, a price. Name the reason." },
+        instead: { weak: "Big retail stores.", strong: "A supermarket candle that smells of nothing after two nights, or a gift card because they ran out of time.", why: "Shoppers compare you with one or two options. Name what they would buy instead." },
+        offer: { weak: "Beautiful handmade candles for every occasion.", strong: "A small-batch soy candle shop.", why: "Name the product the way a customer would search for it." },
+        price: { weak: "Great value.", strong: "$24 for a 200 g jar, $58 for a set of three.", why: "Shoppers compare prices fast. A clear price and what it covers builds trust." },
+        why: { weak: "Our candles are unique, high quality and made with love.", strong: "Pours each batch by hand in runs of 20, uses cotton wicks and ships in 2 working days with a free gift note.", why: "Show what is different in the thing itself: how it is made, how fast it ships, what is included." },
+        proof: { weak: "Customers love our candles.", strong: ["1,200 jars sold since 2022", "“Still smelling it in the hallway on day three.” Marta, review of the Cedar jar", "Free returns within 30 days"], why: "Shoppers fear it will look different in real life. Customer words and photos answer that." }
+      }
+    },
+    {
+      id: "freelancer", name: "Freelancer or agency",
+      desc: "You sell your skill and time to other businesses. A freelance bookkeeper, a web designer, a small agency.",
+      channel: "LinkedIn for business buyers, plus email to your past clients",
+      channelShort: "LinkedIn",
+      platform: "LinkedIn",
+      ask: "reply to a message or book a short call",
+      mistake: "Writing for other freelancers, with tools and tips of the trade, instead of for the person who pays.",
+      rep: [
+        "Publish one named result for a client like your buyer, with the client's permission.",
+        "Show a before and after, with real numbers or real screens.",
+        "Describe your process step by step on one page: what happens in week one, and what the client does.",
+        "Say how you handle changes and extra work, so nobody fears a surprise bill.",
+        "Collect recommendations in the client's own words, with name and role.",
+        "Email your past clients once a quarter. It is often the fastest source of new work.",
+        "Write posts for the person who pays, not for other people in your trade."
+      ],
+      ex: {
+        who: { weak: "Small businesses that need help with their finances.", strong: "Owners of shops and studios with 2 to 10 staff who still do their own books on Sunday night.", why: "One buyer can be worth months of income, so describe the exact kind of person who hires you." },
+        moment: { weak: "When they need a bookkeeper.", strong: "The tax deadline is six weeks away, a shoebox of receipts sits on the desk and the accountant has sent a reminder.", why: "Buyers hire when a problem turns urgent at work. Name that trigger and you can write for it." },
+        instead: { weak: "Other bookkeepers and accountants.", strong: "Doing it themselves in a spreadsheet at night, or paying an accountant to sort out a whole year of mess at once.", why: "Most of your rivals are not other freelancers. They are the spreadsheet, the shoebox and putting it off." },
+        offer: { weak: "Professional bookkeeping solutions tailored to your needs.", strong: "A monthly bookkeeping service for small shops.", why: "State the service as a package a buyer can say yes to." },
+        price: { weak: "Competitive rates.", strong: "$300 a month for up to 100 transactions.", why: "A clear price filters out poor fits early and shows you are sure of your worth." },
+        why: { weak: "I deliver high quality work with great service and attention to detail.", strong: "Closes your books by the 5th of each month, answers every message within one working day and shows the numbers on one page.", why: "Buyers fear paying for something unusable. Say how you work and when they hear from you." },
+        proof: { weak: "Many satisfied clients.", strong: ["11 years in practice, 38 small shops on the books", "No missed filing deadline since 2018", "“I finally know what we earned last month.” Tomas, bakery owner"], why: "A named result for a client like them is the strongest thing you can show." }
+      }
+    },
+    {
+      id: "digital", name: "Digital product or creator",
+      desc: "Something people download or join. A Notion template seller, an ebook author, a newsletter.",
+      channel: "the one platform where you already have attention, plus an email list you own",
+      channelShort: "my main platform, with a link to my email list",
+      platform: "main social",
+      ask: "get the free sample first, or buy with one link",
+      mistake: "Announcing the product once and going quiet. Most buyers need to see it several times, from different angles.",
+      rep: [
+        "Show a look inside: a page, a lesson or the template in use, so people see what they get.",
+        "Share what a buyer did with it, in their own words and with their result.",
+        "State your refund rule in one clear sentence next to the buy button.",
+        "Offer a free part first: a sample, a chapter or a small tool that works on its own.",
+        "Say who the product is not for. It makes the right buyers trust you more.",
+        "Keep an email list you own, and put one sign-up link everywhere you post.",
+        "Show the product again every week from a different angle instead of announcing it once."
+      ],
+      ex: {
+        who: { weak: "Anyone who wants to be more productive.", strong: "Freelance designers who juggle 4 to 8 clients and keep losing deadlines in a pile of notes.", why: "People buy once they trust you and have this problem this month. Name who has it." },
+        moment: { weak: "When they feel disorganised.", strong: "A client emails to ask where the draft is and they realise they forgot the deadline, again, on a Friday afternoon.", why: "Buyers act when a problem bites. Name the moment and your free posts can arrive just then." },
+        instead: { weak: "Other productivity tools.", strong: "A messy page of notes, a spreadsheet nobody updates, or a template they bought and never opened.", why: "The alternative is usually a download they never opened. Say what they do now." },
+        offer: { weak: "The ultimate productivity system for creative professionals.", strong: "A client work template for Notion.", why: "Say what the product is, in a word the buyer would use." },
+        price: { weak: "Best price for the value.", strong: "$29 once, no subscription.", why: "State the price and whether it is one payment. Surprises cause refund fights." },
+        why: { weak: "Innovative, high quality design that is simple and powerful.", strong: "Opens to one board with every client deadline this week, comes with a 12 minute setup video and has a 30 day refund.", why: "Generic content is free. Say what is in yours that they cannot get elsewhere, with a number." },
+        proof: { weak: "Loved by thousands of creators.", strong: ["412 designers use it, rated 4.8 out of 5 by 96 buyers", "“It cut my Friday panic to a ten minute check.” Lena, illustrator", "30 day refund, no questions asked"], why: "Buyers fear another unopened download. A look inside and a buyer's result answer that." }
+      }
+    },
+    {
+      id: "software", name: "Software or app",
+      desc: "A tool people use on a screen. A booking app for barbers, an invoicing tool, a habit tracker.",
+      channel: "the community where your users already talk about the problem, plus your website or app store page",
+      channelShort: "the community where my users talk about this problem",
+      platform: "app store page",
+      ask: "try it free, with one link",
+      mistake: "Listing features. People want the job done, so show the job on the real screen.",
+      rep: [
+        "Publish a short recording of the real screen doing one job from start to finish.",
+        "Share numbers from real use, such as how many bookings or hours it handled last month.",
+        "Name a real user, with their permission, and what changed for them.",
+        "State how fast support answers, and keep to it.",
+        "Offer a free trial or a free tier with no card, and say so near the sign-up button.",
+        "Say how long the first use takes, and make sure it is true.",
+        "State your price and what happens to a customer's data if they leave."
+      ],
+      ex: {
+        who: { weak: "Businesses that want to grow with technology.", strong: "Owners of one to five chair barbershops who take bookings by phone.", why: "A tool is chosen by a person with a job to do. Name that person and the job." },
+        moment: { weak: "When they need a better system.", strong: "A Saturday gets double booked, the shop phone rings through a haircut and a regular walks out annoyed.", why: "People try a tool right after a problem bites. Name that moment and show up there." },
+        instead: { weak: "Other booking apps.", strong: "A paper diary and the shop phone, or a general booking tool that takes a day to set up and charges per chair.", why: "The alternative is often paper, a spreadsheet or a habit. Naming it makes your gain obvious." },
+        offer: { weak: "An innovative platform that streamlines your business.", strong: "A booking app for barbershops.", why: "Say what the tool does in plain words, not what category it belongs to." },
+        price: { weak: "Flexible plans.", strong: "Free for one chair, $15 a month for up to five.", why: "Setup time and price changes are big fears. State the price plainly." },
+        why: { weak: "Powerful, innovative and easy to use, with a great user experience.", strong: "Sets up in 10 minutes, texts each client a reminder the day before and has cut no-shows by a third at the first 30 shops.", why: "People keep a tool only if the first try works. Say how fast it is and what it saves." },
+        proof: { weak: "Trusted by many businesses.", strong: ["30 shops use it daily, 4,200 bookings last month", "“Saturday no-shows went from four to one.” Ravi, owner of a 3 chair shop", "Support replies within 2 hours"], why: "A recording of the real screen and numbers from real use beat any claim." }
+      }
+    }
+  ];
+  var TYPE_BY_ID = {};
+  TYPES.forEach(function (t) { TYPE_BY_ID[t.id] = t; });
+
+  var FIELDS = [
+    { key: "who", step: 2, label: "Who buys", hint: "One real kind of person, not a whole market. It should read well after the word “For”.", kind: "area", rows: 3, empty: "Write one real kind of person. Think of someone who bought last month." },
+    { key: "moment", step: 2, label: "The moment they start looking", hint: "What happens right before they search, call or walk in. Write it as a short sentence.", kind: "area", rows: 3, empty: "Describe the small event that makes them start looking." },
+    { key: "instead", step: 2, label: "What they do today instead", hint: "A competitor, doing it themselves, or doing nothing.", kind: "area", rows: 3, empty: "Say what they do right now when they do not choose you." },
+    { key: "offer", step: 3, label: "What you sell", hint: "Say it as a thing, such as “a mobile grooming van”. It should read well after the word “is”.", kind: "area", rows: 2, empty: "Name the product or service in a few plain words." },
+    { key: "price", step: 3, label: "Price or price range", hint: "A number is enough. “From $60” counts.", kind: "area", rows: 2, empty: "Give a number or a range, even a rough one." },
+    { key: "why", step: 3, label: "Why people pick you over that alternative", hint: "The concrete difference. Start with what you do, such as “comes to your door” or “answers within an hour”. It should read well after the word “that”.", kind: "area", rows: 3, empty: "Say what you do differently, with a number, a time or a place." },
+    { key: "proof", step: 3, label: "Proof", hint: "Up to three short items: a number, a year count, a customer sentence word for word, or a guarantee.", kind: "proof" }
+  ];
+
+  /* ---------- text helpers ---------- */
+  var VAGUE_RE = /\b(quality|best|professional|professionals|solutions?|great service|high[- ]quality|affordable|unique|passionate|innovative|world[- ]class|top[- ]notch|cutting[- ]edge|state[- ]of[- ]the[- ]art|excellent|amazing|premium|competitive rates|great value)\b/gi;
+  var GENERIC_WHO_RE = /\b(everyone|everybody|anyone|anybody|all people|all kinds of people|all types of people)\b/i;
+  var VAGUE_PROOF_RE = /\b(happy customers|great reviews|many (satisfied |happy )?(clients|customers|businesses)|loved by|trusted by many|customers love)\b/i;
+  var TIME_RE = /(\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|same[- ]day|next[- ]day|overnight|within|minutes?|hours?|days?|weeks?|months?|years?|monthly|weekly|daily|mornings?|evenings?|weekends?)\b)/i;
+  var THING_RE = /\b(door|home|house|office|van|truck|shop|store|studio|town|street|neighbou?rhood|city|local|on[- ]site|in person|handmade|by hand|photos?|video|call|phone|text|texts|invoice|report|template|checklist|spreadsheet|screen|box|bag|jar|bottle|wax|wood|steel|cotton|leather|kitchen|garden|room|table|window|socket|sockets|wifi|recording|page|board|refund|guarantee|reminder|reminders|calendar|meals?|food|lunch|menu|schedule)\b/i;
+  var EVENT_RE = /(\d|\b(after|before|when|just|because|while|until|since|once|tonight|today|tomorrow|deadline|moved|broke|broken|lost|got|gets|find|finds|found|notice|noticed|received|booked|runs? out|expires?|visit|birthday|wedding|launch|invoice|tax|arrive|arrives|reminder|call|email|message)\b)/i;
+  var KEEP_CAP = /^(I|I'm|I'll|I've|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|June|July|August|September|October|November|December|Etsy|Shopify|Instagram|Facebook|TikTok|LinkedIn|Google|Amazon|Notion|Zoom|Excel|WhatsApp|YouTube|Pinterest|Airbnb|Uber|Canva|Slack|Stripe|PayPal|Xero|English|American|British)$/;
+
+  function words(s) { var t = s.trim(); return t ? t.split(/\s+/).length : 0; }
+  function clean(s) {
+    return String(s || "").replace(/\s+/g, " ").trim().replace(/^[\s,;:.\-]+/, "").replace(/[\s.,;:!?\-]+$/, "");
+  }
+  function capFirst(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+  function lowerFirst(s, keepWords) {
+    var m = s.match(/^([A-Za-z][A-Za-z'’-]*)([\s\S]*)$/);
+    if (!m) return s;
+    var w = m[1];
+    if (w === "I") return s;
+    if (w.length > 1 && w === w.toUpperCase()) return s;
+    if (/[A-Z]/.test(w.slice(1))) return s;
+    if (KEEP_CAP.test(w)) return s;
+    if (keepWords && keepWords.indexOf(w.toLowerCase()) > -1) return s;
+    if (/^\s+[A-Z][a-z]/.test(m[2])) return s;
+    return w.charAt(0).toLowerCase() + w.slice(1) + m[2];
+  }
+  function dedupe(s) {
+    return s.replace(/\b(that|when|for|is|the|a|an|and|to|of|in|who|which|with|at|on)\s+\1\b/gi, "$1");
+  }
+  function foundVague(text) {
+    var out = [], m;
+    VAGUE_RE.lastIndex = 0;
+    while ((m = VAGUE_RE.exec(text))) {
+      var w = m[0].toLowerCase();
+      if (out.indexOf(w) === -1) out.push(w);
+    }
+    return out;
+  }
+  function vagueMsg(list) {
+    var shown = list.slice(0, 2).map(function (w) { return "“" + w + "”"; }).join(" and ");
+    return "Words like " + shown + " are hard to prove, and every competitor uses them. Say what you do in a way someone could check.";
+  }
+  var IRREG = { have: "has", "do": "does", go: "goes", are: "is", am: "is", "don't": "doesn't", "can't": "can't" };
+  var MODAL = /^(can|could|will|would|should|must|may|might|shall|cannot)$/i;
+  var ADVERB = /^(only|always|also|never|just|still|even|usually|often|really|actually|already|quickly|personally)$/i;
+  function thirdPerson(v) {
+    var lw = v.toLowerCase();
+    if (IRREG[lw]) return IRREG[lw];
+    if (MODAL.test(lw) || /['’]/.test(v)) return v;
+    if (/(s|x|z|ch|sh)$/i.test(v)) return v + "es";
+    if (/[^aeiou]y$/i.test(v)) return v.slice(0, -1) + "ies";
+    return v + "s";
+  }
+  var BASE_VERBS = /^(answer|reply|respond|call|text|email|ship|deliver|include|offer|give|send|fix|come|show|keep|use|work|pour|make|handle|charge|book|return|refund|explain|clean|repair|help|guarantee|provide|take|bring|check|cover|finish|start|test|install|build|do|have|go)$/i;
+  function inflectRest(w) {
+    return w.replace(/(,\s+|\s+and\s+)(we\s+)?(?:(only|always|also|never|just|still|even)\s+)?([A-Za-z']+)/gi, function (m, sep, we, adv, verb) {
+      if (!BASE_VERBS.test(verb)) return m;
+      return sep + (adv ? adv + " " : "") + thirdPerson(verb);
+    });
+  }
+  /* "that ..." fragment: remove a leading connector, turn "we come" into "comes". */
+  function whyFragment(raw, keepWords) {
+    var w = clean(raw);
+    w = w.replace(/^((because|that|which|who)\s+)+/i, "");
+    var m = w.match(/^(we|i|our team|the team|our company|the company)\s+([\s\S]*)$/i);
+    if (m) {
+      var parts = m[2].split(/\s+/);
+      var i = 0;
+      while (i < parts.length - 1 && ADVERB.test(parts[i])) i++;
+      parts[i] = thirdPerson(parts[i]);
+      w = inflectRest(parts.join(" "));
+    }
+    return dedupe(lowerFirst(clean(w), keepWords));
+  }
+  function whoFragment(raw, keepWords) {
+    var w = clean(raw).replace(/^(for\s+)+/i, "").replace(/^(it'?s for|my customers are|our customers are|customers are|they are)\s+/i, "");
+    return dedupe(lowerFirst(clean(w), keepWords));
+  }
+  function momentFragment(raw, keepWords) {
+    var w = clean(raw).replace(/^((the moment( when)?|at the moment|whenever|when|as soon as)\s+)+/i, "");
+    return dedupe(lowerFirst(clean(w), keepWords));
+  }
+  function offerFragment(raw, keepWords) {
+    var w = clean(raw).replace(/^((is|we (sell|offer|provide|are|run)|i (sell|offer|provide|am|run))\s+)+/i, "");
+    return dedupe(lowerFirst(clean(w), keepWords));
+  }
+  function firstClause(frag) {
+    return clean(frag.split(/,|;|\s+and\s+|\s+but\s+/)[0]);
+  }
+
+  /* ---------- feedback rules ---------- */
+  function feedback(key, text) {
+    var t = text.trim(), n = words(t), out = [], v;
+    var F = FIELDS.filter(function (f) { return f.key === key; })[0];
+    if (!t) return [{ l: "hint", m: F.empty }];
+    if (key === "who") {
+      if (n < 4) out.push({ l: "warn", m: "That is very short. Add where they live or work, or what they are dealing with, so a stranger can picture them." });
+      if (GENERIC_WHO_RE.test(t)) out.push({ l: "warn", m: "Writing for “everyone” reaches no one. Try naming one person who bought last month: who were they, and where do they live or work?" });
+      v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+      if (!out.length) out.push(n >= 6 ? { l: "ok", m: "Good. A stranger could picture this person." } : { l: "hint", m: "Good start. Add a place or a situation to make the picture sharper." });
+    } else if (key === "moment") {
+      if (n < 4) out.push({ l: "warn", m: "Too short to picture. Describe what happened just before they searched, called or walked in." });
+      v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+      if (n >= 4 && !EVENT_RE.test(t) && !/,/.test(t)) out.push({ l: "warn", m: "Try starting with a small event: what happened in the hour before? A date, a breakdown, a message, a visit." });
+      if (!out.length) out.push({ l: "ok", m: "Good. This is a moment you could show up in." });
+    } else if (key === "instead") {
+      if (/^(nothing|they do nothing|do nothing|they do not do anything)\.?$/i.test(t)) {
+        out.push({ l: "hint", m: "Doing nothing is a real answer. Add what it costs them: what goes wrong or gets put off?" });
+      } else {
+        if (n < 4) out.push({ l: "warn", m: "Name what they do today in a few more words: a company, a habit or doing it themselves." });
+        if (n < 8 && /^(the\s+)?(other\s+)?(companies|competitors|competition|businesses|others)\b/i.test(t)) out.push({ l: "warn", m: "Name what they really do today: a place, a person or a habit. “Other companies” does not help." });
+        v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+        if (!out.length) out.push({ l: "ok", m: "Good. The alternative is something you can see." });
+      }
+    } else if (key === "offer") {
+      if (n < 4) out.push({ l: "warn", m: "Say a little more. What exactly do they get? Aim for at least four words." });
+      v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+      if (/^(we|i)\s/i.test(t)) out.push({ l: "hint", m: "Write it as a thing, such as “a mobile grooming van”. It reads best in the sentence." });
+      if (!out.length) out.push({ l: "ok", m: "Clear. A stranger knows what you sell." });
+    } else if (key === "price") {
+      if (!/\d|\bfree\b/i.test(t)) out.push({ l: "warn", m: "Add a number. A “from” price or a range is fine." });
+      v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+      if (!out.length) out.push({ l: "ok", m: "Good. A stated price builds trust." });
+    } else if (key === "why") {
+      if (n < 4) out.push({ l: "warn", m: "That is very short. Say what you do differently, in a few more words." });
+      v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+      var concrete = TIME_RE.test(t) || THING_RE.test(t) || /\s[A-Z][a-z]{2,}/.test(t);
+      if (n >= 4 && !concrete) out.push({ l: "warn", m: "Add one number, one time or one place: how long it takes, how many, or where. Something a stranger can check." });
+      if (n >= 4 && concrete && !v.length) out.push({ l: "ok", m: "Good. You gave something a stranger can check." });
+      var first = clean(t).replace(/^(because|that|which|who)\s+/i, "").split(/\s+/)[0] || "";
+      if (n >= 4 && !/^(we|i|our)$/i.test(first) && !/s$/i.test(first)) out.push({ l: "hint", m: "Tip: start with what you do, in the form that fits after “that”: “comes”, “answers”, “delivers”." });
+    }
+    return out;
+  }
+  function proofFeedback(text) {
+    var t = text.trim(), n = words(t), out = [], v;
+    if (!t) return out;
+    if (n < 2) out.push({ l: "warn", m: "Add a few more words so someone can check it." });
+    v = foundVague(t); if (v.length) out.push({ l: "warn", m: vagueMsg(v) });
+    if (VAGUE_PROOF_RE.test(t)) out.push({ l: "warn", m: "Say how many, or quote one customer word for word." });
+    if (!out.length && !/\d|["“]|guarantee|refund|licen[cs]ed|certified|insured|since/i.test(t)) out.push({ l: "hint", m: "Add a number, a year count, a customer sentence word for word, or a guarantee." });
+    if (!out.length) out.push({ l: "ok", m: "Good. Someone can check that." });
+    return out;
+  }
+
+  /* ---------- state + storage ---------- */
+  var KEY = "positionYourBusiness.v1";
+  var params = new URLSearchParams(location.search);
+  var DEMO = params.get("demo") === "1";
+  var memoryStore = null;
+  function blank() {
+    return { step: 0, type: "", name: "", who: "", moment: "", instead: "", offer: "", price: "", why: "", proof: [""], rep: {} };
+  }
+  var S = blank();
+  function load() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (raw) {
+        var o = JSON.parse(raw);
+        if (o && typeof o === "object") {
+          var b = blank();
+          Object.keys(b).forEach(function (k) { if (o[k] !== undefined && typeof o[k] === typeof b[k]) b[k] = o[k]; });
+          if (!Array.isArray(b.proof) || !b.proof.length) b.proof = [""];
+          b.proof = b.proof.slice(0, 3).map(function (p) { return String(p); });
+          if (b.type && !TYPE_BY_ID[b.type]) b.type = "";
+          if (b.step < 0 || b.step > 4) b.step = 0;
+          S = b;
+        }
+      }
+    } catch (e) { S = blank(); }
+  }
+  function save() {
+    if (DEMO) return;
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { memoryStore = S; }
+  }
+  function loadDemo() {
+    S = blank();
+    S.type = "freelancer";
+    S.name = "Steady Plate Nutrition";
+    S.who = "Office workers in their 30s and 40s who skip lunch and eat late";
+    S.moment = "The company health check is back, and the doctor says to change how they eat";
+    S.instead = "A calorie counting app they quit after two weeks, or a meal plan copied from the internet";
+    S.offer = "One-to-one nutrition coaching over 8 weeks";
+    S.price = "$320 for the 8 weeks, with a weekly 30-minute video call";
+    S.why = "Starts from the meals you already eat, fits your work calendar and bans no food";
+    S.proof = ["9 years as a registered dietitian", "210 clients coached since 2020", "\u201cFirst plan I kept past week three, because it started from my own lunches.\u201d Marta, project manager"];
+    S.rep = { "freelancer:0": true, "freelancer:4": true };
+    var st = parseInt(params.get("step"), 10);
+    S.step = st >= 0 && st <= 4 ? st : 4;
+  }
+
+  /* ---------- dom helpers ---------- */
+  function $(s, r) { return (r || document).querySelector(s); }
+  function el(tag, props, kids) {
+    var e = document.createElement(tag);
+    if (props) Object.keys(props).forEach(function (k) {
+      var v = props[k];
+      if (v === false || v == null) return;
+      if (k === "class") e.className = v;
+      else if (k === "text") e.textContent = v;
+      else if (k === "html") e.innerHTML = v;
+      else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? "" : v);
+    });
+    (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function announce(msg) { var l = $("#live"); l.textContent = ""; setTimeout(function () { l.textContent = msg; }, 30); }
+  function curType() { return TYPE_BY_ID[S.type] || null; }
+  function nameOf(fallback) { return clean(S.name) || fallback; }
+  function keepWords() {
+    var out = [], first = clean(S.name).split(/\s+/)[0];
+    if (first) out.push(first.toLowerCase());
+    return out;
+  }
+
+  /* ---------- type cards ---------- */
+  function buildTypes() {
+    var g = $("#tgrid");
+    TYPES.forEach(function (t) {
+      var input = el("input", { type: "radio", name: "btype", value: t.id, id: "bt-" + t.id });
+      input.addEventListener("change", function () {
+        S.type = t.id; save(); onTypeChange();
+      });
+      var body = el("span", { class: "tbody" });
+      body.innerHTML = TYPE_ICON[t.id];
+      body.appendChild(el("b", null, [el("span", { text: t.name }), el("span", { html: TICK })]));
+      body.appendChild(el("span", { class: "d", text: t.desc }));
+      g.appendChild(el("label", { class: "tcard", for: "bt-" + t.id }, [input, body]));
+    });
+  }
+  function syncTypeCards() {
+    TYPES.forEach(function (t) { $("#bt-" + t.id).checked = S.type === t.id; });
+    var box = $("#mistake1"), t = curType();
+    if (!t) { box.hidden = true; return; }
+    box.hidden = false;
+    box.textContent = "";
+    box.insertAdjacentHTML("beforeend", ICON.warn);
+    box.appendChild(el("p", null, [el("b", { text: "A common mistake for a " + t.name.toLowerCase() + ": " }), document.createTextNode(t.mistake)]));
+  }
+  function onTypeChange() {
+    syncTypeCards();
+    updateGuides();
+    updateProgress();
+  }
+
+  /* ---------- field rows ---------- */
+  var fbNodes = {};
+  function setFeedback(node, list) {
+    node.textContent = "";
+    list.forEach(function (f) {
+      var li = el("li", { class: f.l });
+      var icon = f.l === "warn" ? ICON.warn : f.l === "ok" ? ICON.ok : ICON.info;
+      li.innerHTML = icon;
+      li.appendChild(el("span", { text: (f.l === "warn" ? "Check this: " : "") + f.m }));
+      node.appendChild(li);
+    });
+  }
+  function buildRows() {
+    FIELDS.forEach(function (f) {
+      var host = $(f.step === 2 ? "#rows2" : "#rows3");
+      var left = el("div");
+      var fbId = "fb-" + f.key;
+      var hintId = "hint-" + f.key;
+      if (f.kind === "proof") {
+        left.appendChild(el("p", { class: "fl", id: "lbl-proof", text: f.label }));
+        left.appendChild(el("p", { class: "hintline", text: f.hint }));
+        left.appendChild(el("div", { id: "proofRows" }));
+        left.appendChild(el("div", { class: "addrow" }, [el("button", { type: "button", class: "btn small", id: "addProof", html: ICON.plus + "<span>Add another proof</span>" })]));
+        left.appendChild(el("ul", { class: "fb", id: fbId, "aria-live": "polite" }));
+      } else {
+        left.appendChild(el("label", { class: "fl", for: "f-" + f.key, text: f.label }));
+        left.appendChild(el("p", { class: "hintline", id: hintId, text: f.hint }));
+        var inp = f.kind === "area"
+          ? el("textarea", { id: "f-" + f.key, rows: f.rows, "data-key": f.key, "aria-describedby": hintId + " " + fbId, autocomplete: "off" })
+          : el("input", { type: "text", id: "f-" + f.key, "data-key": f.key, "aria-describedby": hintId + " " + fbId, autocomplete: "off" });
+        left.appendChild(inp);
+        left.appendChild(el("ul", { class: "fb", id: fbId, "aria-live": "polite" }));
+        inp.addEventListener("input", function () {
+          S[f.key] = inp.value; save(); setFeedback($("#" + fbId), feedback(f.key, inp.value)); updateProgress();
+        });
+      }
+      var guide = el("aside", { class: "guide", id: "guide-" + f.key, "aria-label": "Examples for " + f.label });
+      host.appendChild(el("div", { class: "row" }, [left, guide]));
+      fbNodes[f.key] = $("#" + fbId);
+    });
+    $("#addProof").addEventListener("click", function () {
+      if (S.proof.length >= 3) return;
+      S.proof.push(""); save(); renderProof();
+      var ins = document.querySelectorAll("#proofRows textarea"); ins[ins.length - 1].focus();
+    });
+  }
+  function renderProof() {
+    var host = $("#proofRows");
+    host.textContent = "";
+    S.proof.forEach(function (val, i) {
+      var id = "f-proof-" + i, fid = "fb-proof-" + i;
+      var input = el("textarea", { id: id, rows: 2, class: "short", autocomplete: "off", "aria-describedby": fid });
+      input.value = val;
+      var fb = el("ul", { class: "fb", id: fid, "aria-live": "polite" });
+      input.addEventListener("input", function () {
+        S.proof[i] = input.value; save(); setFeedback(fb, proofFeedback(input.value)); updateProgress();
+      });
+      var rm = el("button", { type: "button", class: "rm", "aria-label": "Remove proof " + (i + 1), html: ICON.x + "<span>Remove</span>" });
+      rm.addEventListener("click", function () {
+        if (S.proof.length === 1) { S.proof[0] = ""; }
+        else { S.proof.splice(i, 1); }
+        save(); renderProof(); updateProgress();
+        var ins = document.querySelectorAll("#proofRows textarea");
+        if (ins.length) ins[Math.min(i, ins.length - 1)].focus();
+      });
+      host.appendChild(el("div", { class: "proofrow" }, [
+        el("label", { for: id, text: "Proof " + (i + 1) }), input, rm, fb
+      ]));
+      setFeedback(fb, proofFeedback(val));
+    });
+    $("#addProof").disabled = S.proof.length >= 3;
+    var any = S.proof.some(function (p) { return p.trim(); });
+    setFeedback(fbNodes.proof, any ? [] : [{ l: "hint", m: "Add at least one. A real number or a real customer sentence is enough." }]);
+    if (S.proof.length >= 3) $("#addProof").title = "Three is enough";
+    else $("#addProof").removeAttribute("title");
+  }
+  function updateGuides() {
+    var t = curType();
+    FIELDS.forEach(function (f) {
+      var g = $("#guide-" + f.key);
+      g.textContent = "";
+      if (!t) {
+        g.appendChild(el("h3", { text: "Examples appear here" }));
+        g.appendChild(el("p", { text: "Pick your kind of business in step 1 and this box shows a weak and a strong answer written for it." }));
+        g.appendChild(el("div", null, [el("button", { type: "button", class: "btn small", "data-go": "1", text: "Pick a business type" })]));
+        return;
+      }
+      var ex = t.ex[f.key];
+      g.appendChild(el("h3", { text: "Examples for a " + t.name.toLowerCase() }));
+      g.appendChild(el("div", { class: "gx weak" }, [el("span", { class: "tag", text: "Too vague" }), el("p", { text: ex.weak })]));
+      var strong = el("div", { class: "gx strong" }, [el("span", { class: "tag", text: "Specific" })]);
+      if (Array.isArray(ex.strong)) {
+        var ul = el("ul");
+        ex.strong.forEach(function (s) { ul.appendChild(el("li", { text: s })); });
+        strong.appendChild(ul);
+      } else strong.appendChild(el("p", { text: ex.strong }));
+      g.appendChild(strong);
+      g.appendChild(el("p", { class: "why-line", html: ICON.info }));
+      g.lastChild.appendChild(el("span", { text: ex.why }));
+    });
+  }
+  function fillInputs() {
+    $("#f-name").value = S.name;
+    FIELDS.forEach(function (f) {
+      if (f.kind === "proof") return;
+      $("#f-" + f.key).value = S[f.key];
+      setFeedback(fbNodes[f.key], feedback(f.key, S[f.key]));
+    });
+    renderProof();
+  }
+
+  /* ---------- progress ---------- */
+  var STEP_LABELS = ["Business type", "Who buys", "What you offer", "Your positioning"];
+  var STEP_TITLES = ["What kind of business is it?", "Who buys, and when", "What you offer, and why you", "Your positioning"];
+  function complete(n) {
+    if (n === 1) return !!S.type;
+    if (n === 2) return !!(S.who.trim() && S.moment.trim() && S.instead.trim());
+    if (n === 3) return !!(S.offer.trim() && S.price.trim() && S.why.trim() && S.proof.some(function (p) { return p.trim(); }));
+    if (n === 4) return complete(1) && complete(2) && complete(3);
+    return false;
+  }
+  function buildProgress() {
+    var ol = $("#progressList");
+    STEP_LABELS.forEach(function (lab, i) {
+      var b = el("button", { type: "button", class: "pstep", "data-go": String(i + 1), "data-n": String(i + 1) }, [
+        el("span", { class: "n", text: String(i + 1) }), el("span", { class: "lbl", text: lab })
+      ]);
+      ol.appendChild(el("li", null, [b]));
+    });
+  }
+  function updateProgress() {
+    var nav = $("#progress");
+    nav.hidden = S.step === 0;
+    var btns = document.querySelectorAll(".pstep");
+    btns.forEach(function (b) {
+      var n = parseInt(b.getAttribute("data-n"), 10);
+      var cur = n === S.step, done = complete(n) && n !== 4;
+      b.classList.toggle("cur", cur);
+      b.classList.toggle("done", done);
+      if (cur) b.setAttribute("aria-current", "step"); else b.removeAttribute("aria-current");
+      var num = $(".n", b);
+      num.innerHTML = "";
+      if (done && !cur) num.innerHTML = ICON.check.replace('class="i"', 'class="i" style="width:14px;height:14px"');
+      else num.textContent = String(n);
+      b.setAttribute("aria-label", "Step " + n + ": " + STEP_LABELS[n - 1] + (done ? ", filled in" : ""));
+    });
+    if (S.step > 0) {
+      var p = $("#ptext");
+      p.innerHTML = "";
+      p.appendChild(el("strong", { text: "Step " + S.step + " of 4: " }));
+      p.appendChild(document.createTextNode(STEP_TITLES[S.step - 1]));
+    }
+  }
+
+  /* ---------- navigation ---------- */
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function go(n, focusKey) {
+    S.step = n; save();
+    document.querySelectorAll(".step").forEach(function (s) { s.hidden = parseInt(s.getAttribute("data-step"), 10) !== n; });
+    if (n === 4) renderResults();
+    if (n === 2 || n === 3) updateGuides();
+    updateProgress();
+    window.scrollTo(0, 0);
+    var target = focusKey ? $(focusKey === "proof" ? "#f-proof-0" : "#f-" + focusKey) : null;
+    if (!target) target = $("#t" + n);
+    if (target) { target.setAttribute("tabindex", target.tagName === "H1" ? "-1" : target.getAttribute("tabindex") || null); target.focus({ preventScroll: true }); }
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-go]") : null;
+    if (b) { go(parseInt(b.getAttribute("data-go"), 10), b.getAttribute("data-focus")); }
+  });
+
+  /* ---------- copy ---------- */
+  function copyText(text, btn, label) {
+    function done(ok) {
+      var orig = btn.getAttribute("data-label") || btn.textContent.trim();
+      btn.setAttribute("data-label", orig);
+      btn.innerHTML = (ok ? ICON.check : ICON.copy) + "<span>" + (ok ? "Copied" : "Press Ctrl+C") + "</span>";
+      announce(ok ? (label || "Text") + " copied." : "Could not copy. Select the text and copy it by hand.");
+      setTimeout(function () { btn.innerHTML = ICON.copy + "<span>" + orig + "</span>"; }, 1900);
+    }
+    function fallback() {
+      var ta = el("textarea", { "aria-hidden": "true", style: "position:fixed;left:-9999px;top:0" });
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta); done(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else fallback();
+  }
+  function copyBtn(getText, label, canCopy) {
+    var b = el("button", { type: "button", class: "btn small", html: ICON.copy + "<span>Copy</span>" });
+    b.setAttribute("data-label", "Copy");
+    if (canCopy === false) { b.disabled = true; b.title = "Fill in the missing parts first"; }
+    b.addEventListener("click", function () { copyText(getText(), b, label); });
+    return b;
+  }
+
+  /* ---------- results ---------- */
+  function seg(text, kind, step, focus) { return { t: text, k: kind, step: step, focus: focus }; }
+  function segsToText(segs) { return segs.map(function (s) { return s.k === "miss" ? "[" + s.t + "]" : s.t; }).join(""); }
+  function segsMissing(segs) { return segs.some(function (s) { return s.k === "miss"; }); }
+  function renderSegs(segs, container) {
+    segs.forEach(function (s) {
+      if (s.k === "user") container.appendChild(el("span", { class: "u", text: s.t }));
+      else if (s.k === "miss") container.appendChild(el("button", { type: "button", class: "miss", "data-go": String(s.step), "data-focus": s.focus || null, text: "add " + s.t + " in step " + s.step }));
+      else container.appendChild(document.createTextNode(s.t));
+    });
+  }
+
+  function computeParts() {
+    var kw = keepWords();
+    var name = clean(S.name);
+    var p = {
+      name: name,
+      who: whoFragment(S.who, kw),
+      moment: momentFragment(S.moment, kw),
+      offer: offerFragment(S.offer, kw),
+      why: whyFragment(S.why, kw),
+      price: clean(S.price),
+      instead: clean(S.instead),
+      proof: S.proof.map(clean).filter(Boolean)
+    };
+    return p;
+  }
+  function sentenceSegs(p) {
+    return [
+      seg("For ", "glue"),
+      p.who ? seg(p.who, "user") : seg("who buys", "miss", 2, "who"),
+      seg(" when ", "glue"),
+      p.moment ? seg(p.moment, "user") : seg("the moment", "miss", 2, "moment"),
+      seg(", ", "glue"),
+      p.name ? seg(p.name, "user") : seg("your business name", "miss", 1, "name"),
+      seg(" is ", "glue"),
+      p.offer ? seg(p.offer, "user") : seg("what you sell", "miss", 3, "offer"),
+      seg(" that ", "glue"),
+      p.why ? seg(p.why, "user") : seg("why people pick you", "miss", 3, "why"),
+      seg(".", "glue")
+    ];
+  }
+  function headlineSegs(p) {
+    var clause = firstClause(p.why);
+    return [
+      p.name ? seg(p.name, "user") : seg("your business name", "miss", 1, "name"),
+      seg(" ", "glue"),
+      clause ? seg(clause, "user") : seg("why people pick you", "miss", 3, "why")
+    ];
+  }
+  function sublineSegs(p) {
+    var out = [
+      p.offer ? seg(capFirst(p.offer), "user") : seg("what you sell", "miss", 3, "offer"),
+      seg(" for ", "glue"),
+      p.who ? seg(p.who, "user") : seg("who buys", "miss", 2, "who"),
+      seg(".", "glue")
+    ];
+    if (p.price) { out.push(seg(" ", "glue")); out.push(seg(capFirst(p.price) + ".", "user")); }
+    return out;
+  }
+  function bioText(p) {
+    var clause = firstClause(p.why);
+    var head = p.name && clause ? p.name + " " + clause : "";
+    var cands = [];
+    if (head && p.offer && p.who) cands.push(head + ". " + capFirst(p.offer) + " for " + p.who + ".");
+    if (head && p.who) cands.push(head + ". For " + p.who + ".");
+    if (head) cands.push(head + ".");
+    if (p.name && p.offer) cands.push(p.name + ": " + p.offer + ".");
+    cands = cands.map(function (c) { return dedupe(c); });
+    for (var i = 0; i < cands.length; i++) if (cands[i].length <= 160) return cands[i];
+    if (cands.length) return cands.sort(function (a, b) { return a.length - b.length; })[0];
+    return "";
+  }
+  function whyFull(p) {
+    if (!p.why) return null;
+    return (p.name ? p.name + " " : "") + (p.name ? p.why : capFirst(p.why)) + ".";
+  }
+
+  /* score */
+  function scoreChecks(p) {
+    var vWho = foundVague(S.who).length, vMoment = foundVague(S.moment).length, vWhy = foundVague(S.why).length;
+    var nWho = words(S.who), nMoment = words(S.moment), nWhy = words(S.why);
+    var whoOk = nWho >= 5 && !GENERIC_WHO_RE.test(S.who) && !vWho;
+    var momentOk = nMoment >= 6 && !vMoment && (EVENT_RE.test(S.moment) || /,| and /.test(S.moment));
+    var concrete = TIME_RE.test(S.why) || THING_RE.test(S.why) || /\s[A-Z][a-z]{2,}/.test(S.why);
+    var whyOk = nWhy >= 5 && concrete && !vWhy;
+    var proofN = S.proof.filter(function (x) { return words(x) >= 2 && !VAGUE_PROOF_RE.test(x) && !foundVague(x).length; }).length;
+    var priceOk = /\d|\bfree\b/i.test(S.price) || /[$€£]\s?\d/.test(S.offer);
+    return [
+      { ok: whoOk, name: "The buyer is one specific kind of person", pass: "You described one kind of person in enough detail to picture them.", fix: "Describe one real person who bought last month: who they are and where they live or work. Leave out words like everyone, anyone and all people." },
+      { ok: momentOk, name: "The moment is a concrete event", pass: "You described an event someone could be in the middle of.", fix: "Say what happened right before they searched, called or walked in. Start with a small event, not a feeling." },
+      { ok: whyOk, name: "The difference is concrete", pass: "Your difference holds a number, a time, a place or a named thing, and no empty praise.", fix: "Add a number, a time, a place or a named thing, and cut words like quality, best and professional." },
+      { ok: proofN >= 1, name: "At least one proof item", pass: proofN + (proofN === 1 ? " proof item is" : " proof items are") + " ready to show.", fix: "Add one proof item: a number, a year count, a customer sentence word for word, or a guarantee." },
+      { ok: priceOk, name: "The offer states a price or range", pass: "Your price is stated, so nobody has to ask.", fix: "Say what it costs, or give a range. A “from” price is fine." }
+    ];
+  }
+
+  function renderResults() {
+    var host = $("#results");
+    host.textContent = "";
+    if (DEMO) host.appendChild(el("p", { class: "demo-note", text: "Example business, made up to show how this works." }));
+    var p = computeParts();
+    var t = curType();
+    var checks = scoreChecks(p);
+    var passN = checks.filter(function (c) { return c.ok; }).length;
+    var score = passN * 20;
+
+    /* a. the sheet */
+    var sheet = el("div", { class: "sheet" });
+    sheet.appendChild(el("h2", { text: p.name ? p.name : "Your value proposition" }));
+    sheet.appendChild(el("p", { class: "sub", text: "Three lengths of the same idea. Copy the one that fits the place you are writing in." }));
+
+    // sentence
+    var sSegs = sentenceSegs(p);
+    var vp1 = el("div", { class: "vp" });
+    vp1.appendChild(el("div", { class: "vphead" }, [el("h3", { text: "One sentence" }), copyBtn(function () { return segsToText(sSegs); }, "Sentence", !segsMissing(sSegs))]));
+    var d1 = el("p", { class: "doc sentence" }); renderSegs(sSegs, d1); vp1.appendChild(d1);
+    vp1.appendChild(el("p", { class: "legend", html: "<i>Highlighted words</i> are yours, exactly as you wrote them. The rest only joins them together." }));
+    sheet.appendChild(vp1);
+
+    // headline + subline
+    var hSegs = headlineSegs(p), subSegs = sublineSegs(p);
+    var vp2 = el("div", { class: "vp" });
+    vp2.appendChild(el("div", { class: "vphead" }, [el("h3", { text: "Headline and subline" }), copyBtn(function () { return segsToText(hSegs) + "\n" + segsToText(subSegs); }, "Headline and subline", !segsMissing(hSegs) && !segsMissing(subSegs))]));
+    var hd = el("p", { class: "headline" }); renderSegs(hSegs, hd); vp2.appendChild(hd);
+    var sb = el("p", { class: "subline" }); renderSegs(subSegs, sb); vp2.appendChild(sb);
+    sheet.appendChild(vp2);
+
+    // bio
+    var bio = bioText(p);
+    var vp3 = el("div", { class: "vp" });
+    vp3.appendChild(el("div", { class: "vphead" }, [el("h3", { text: "Short bio, under 160 characters" }), copyBtn(function () { return bio; }, "Bio", !!bio)]));
+    if (bio) {
+      vp3.appendChild(el("p", { class: "doc", text: bio }));
+      var over = bio.length > 160;
+      vp3.appendChild(el("p", { class: "count" + (over ? " over" : ""), text: bio.length + " of 160 characters" + (over ? ". Too long. Shorten your answers in steps 2 and 3." : ".") }));
+    } else {
+      var ph = el("p", { class: "doc" });
+      renderSegs([seg("your business name", "miss", 1, "name"), seg(" ", "glue"), seg("why people pick you", "miss", 3, "why")], ph);
+      vp3.appendChild(ph);
+      vp3.appendChild(el("p", { class: "count", text: "0 of 160 characters." }));
+    }
+    sheet.appendChild(vp3);
+
+    // b. table
+    var vp4 = el("div", { class: "vp" });
+    vp4.appendChild(el("div", { class: "vphead" }, [el("h3", { text: "You against the alternative" })]));
+    var tbl = el("table", { class: "cmp" });
+    var cap = el("caption", { class: "sr", text: "Comparison of what buyers do today and what they get with you" });
+    tbl.appendChild(cap);
+    var tb = el("tbody");
+    function row(label, cell) { tb.appendChild(el("tr", null, [el("th", { scope: "row", text: label }), cell])); }
+    var c1 = el("td");
+    if (p.instead) c1.textContent = capFirst(p.instead) + "."; else renderSegs([seg("what they do today", "miss", 2, "instead")], c1);
+    var c2 = el("td"), wf = whyFull(p);
+    if (wf) c2.textContent = wf; else renderSegs([seg("why people pick you", "miss", 3, "why")], c2);
+    var c3 = el("td");
+    if (p.proof.length) { var ul = el("ul"); p.proof.forEach(function (x) { ul.appendChild(el("li", { text: capFirst(x) })); }); c3.appendChild(ul); }
+    else renderSegs([seg("a proof item", "miss", 3, "proof")], c3);
+    row("What they do today", c1); row("With you", c2); row("Your proof", c3);
+    tbl.appendChild(tb); vp4.appendChild(tbl);
+    sheet.appendChild(vp4);
+
+    // c. score
+    var vp5 = el("div", { class: "vp" });
+    vp5.appendChild(el("div", { class: "vphead" }, [el("h3", { text: "Clarity score" })]));
+    var sc = el("div", { class: "score" });
+    var left = el("div");
+    var verdict = score >= 80 ? "Clear" : score >= 60 ? "Getting there" : "Needs work";
+    left.appendChild(el("div", { class: "scorenum" }, [el("b", { text: String(score) }), el("span", { text: "out of 100" }), el("em", { text: verdict })]));
+    var meter = el("div", { class: "meter", role: "img", "aria-label": "Clarity score " + score + " out of 100. " + passN + " of 5 checks passed." });
+    checks.forEach(function (c) { meter.appendChild(el("i", { class: c.ok ? "on" : "" })); });
+    left.appendChild(meter);
+    left.appendChild(el("p", { class: "count", text: passN + " of 5 checks passed. Each check is worth 20 points." }));
+    var ul2 = el("ul", { class: "checks" });
+    checks.forEach(function (c) {
+      var li = el("li", { class: c.ok ? "pass" : "fail" });
+      li.innerHTML = c.ok ? ICON.ok : ICON.cross;
+      li.appendChild(el("span", null, [el("b", { text: c.name }), el("span", { class: "st", text: c.ok ? "Pass" : "Fix" })]));
+      li.appendChild(el("span", { class: "t", text: c.ok ? c.pass : c.fix }));
+      ul2.appendChild(li);
+    });
+    sc.appendChild(left); sc.appendChild(ul2);
+    vp5.appendChild(sc);
+    sheet.appendChild(vp5);
+    host.appendChild(sheet);
+
+    /* d. reputation checklist */
+    var rb = el("section", { class: "block", "aria-labelledby": "rep-h" });
+    rb.appendChild(el("h2", { id: "rep-h", text: "Your reputation checklist" }));
+    if (!t) {
+      rb.appendChild(el("p", { class: "sub", text: "The checklist depends on your kind of business." }));
+      rb.appendChild(el("div", { class: "dl-row" }, [el("button", { type: "button", class: "btn", "data-go": "1", text: "Pick a business type in step 1" })]));
+    } else {
+      rb.appendChild(el("p", { class: "sub", text: "Each item is something customers of a " + t.name.toLowerCase() + " look for before they trust you. Tick what you already do. Your ticks are saved." }));
+      var tip = el("div", { class: "tipbox" }); tip.innerHTML = ICON.warn;
+      tip.appendChild(el("p", null, [el("b", { text: "Common mistake: " }), document.createTextNode(t.mistake)]));
+      rb.appendChild(tip);
+      var list = el("ul", { class: "checklist" });
+      var prog = el("p", { class: "progressline" });
+      function updProg() {
+        var n = t.rep.filter(function (_, i) { return S.rep[t.id + ":" + i]; }).length;
+        prog.textContent = n + " of " + t.rep.length + " done.";
+      }
+      t.rep.forEach(function (txt, i) {
+        var k = t.id + ":" + i;
+        var cb = el("input", { type: "checkbox", id: "rep-" + i });
+        cb.checked = !!S.rep[k];
+        cb.addEventListener("change", function () { if (cb.checked) S.rep[k] = true; else delete S.rep[k]; save(); updProg(); });
+        list.appendChild(el("li", null, [el("label", { for: "rep-" + i }, [cb, el("span", { text: txt })])]));
+      });
+      rb.appendChild(list); rb.appendChild(prog); updProg();
+    }
+    host.appendChild(rb);
+
+    /* e. use with AI */
+    var ai = el("section", { class: "block", "aria-labelledby": "ai-h" });
+    ai.appendChild(el("h2", { id: "ai-h", text: "Use it with AI" }));
+    ai.appendChild(el("p", { class: "sub", text: "Your positioning works best when an AI assistant knows it. Download your Business Profile once, then reuse it for every request." }));
+    var dl = el("div", { class: "dl-row" });
+    var dlb = el("button", { type: "button", class: "btn primary", html: ICON.download + "<span>Download my Business Profile</span>" });
+    dlb.addEventListener("click", function () { downloadProfile(); announce("business-profile.md downloaded."); });
+    dl.appendChild(dlb);
+    ai.appendChild(dl);
+    ai.appendChild(el("h3", { text: "What to do next", style: "margin-top:34px;font-size:1.3rem" }));
+    var st = el("ol", { class: "steps3" });
+    ["Open Claude or ChatGPT and start a new chat.", "Attach the file business-profile.md that you just downloaded.", "Paste one of the requests below and send it. Read the answer and fix anything that does not sound like you."].forEach(function (x) { st.appendChild(el("li", { text: x })); });
+    ai.appendChild(st);
+    ai.appendChild(el("h3", { text: "Five requests to start with", style: "margin-top:34px;font-size:1.3rem" }));
+    var reqs = el("ul", { class: "reqs" });
+    aiRequests().forEach(function (r) {
+      var li = el("li", { class: "req" });
+      li.appendChild(el("h3", null, [el("span", { text: r.title }), copyBtn(function () { return r.text; }, r.title)]));
+      li.appendChild(el("p", { text: r.text }));
+      reqs.appendChild(li);
+    });
+    ai.appendChild(reqs);
+    ai.appendChild(el("p", { class: "skillnote" }, [
+      el("span", { text: "You can skip all of this. The free Week of Posts helper does it for you in Claude or ChatGPT: it reads your profile and writes a week of posts that fit your business. " }),
+      el("a", { href: "https://gumroad.com/l/sersn", target: "_blank", rel: "noopener", text: "Get the free Week of Posts helper" })
+    ]));
+    ai.appendChild(el("p", { class: "skillnote" }, [
+      el("span", { text: "Want the rest of your marketing done too? The Full Marketing Flow asks for your stories, then writes your reputation texts, an offer, a week of posts and your follow-up messages. " }),
+      el("a", { href: "https://gumroad.com/l/oxoozs", target: "_blank", rel: "noopener", text: "See The Full Marketing Flow ($29)" })
+    ]));
+    host.appendChild(ai);
+
+    /* f. print */
+    var pr = el("section", { class: "printrow", "aria-label": "Keep a copy" });
+    var pb = el("button", { type: "button", class: "btn", html: ICON.print + "<span>Print or save as PDF</span>" });
+    pb.addEventListener("click", function () { buildPrintSheet(p, checks, score, bio); window.print(); });
+    pr.appendChild(pb);
+    pr.appendChild(el("p", { text: "Prints one clean page with your positioning only. Choose “Save as PDF” in the print window to keep a file." }));
+    host.appendChild(pr);
+
+    buildPrintSheet(p, checks, score, bio);
+  }
+
+  function aiRequests() {
+    var t = curType();
+    var n = nameOf("my business");
+    var channel = t ? t.channelShort : "the place where my buyers already look";
+    var platform = t ? t.platform : "main social";
+    var bioWhere = platform === "main social" ? "my main social profile" : platform === "map listing" || platform === "app store page" ? "my " + platform : "my " + platform + " profile";
+    return [
+      { title: "Five posts", text: "Using my Business Profile, write five posts for " + channel + ", each with a different angle, and never invent a review or a number." },
+      { title: "An About page", text: "Using my Business Profile, write an About page for " + n + ". Keep it under 250 words, use only facts from the profile, and mark anything you had to guess." },
+      { title: "A reply to a negative review", text: "Using my Business Profile, write a calm, honest reply to a negative review of " + n + ". Here is the review: [paste the review here]. Do not make excuses, and do not promise anything that is not in the profile." },
+      { title: "A bio for one profile", text: "Using my Business Profile, write a bio for " + bioWhere + " for " + n + ". Keep it under 150 characters and make it clear who it is for." },
+      { title: "A pitch for “what do you do?”", text: "Using my Business Profile, write a two sentence answer I can say out loud when someone asks what " + n + " does. Use plain words and no jargon." }
+    ];
+  }
+
+  /* ---------- profile download ---------- */
+  function todayStr() {
+    var d = new Date(), z = function (x) { return (x < 10 ? "0" : "") + x; };
+    return d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate());
+  }
+  function buildProfile() {
+    var t = curType();
+    var name = clean(S.name), who = clean(S.who), moment = clean(S.moment), instead = clean(S.instead);
+    var offer = clean(S.offer), price = clean(S.price), why = clean(S.why);
+    var proof = S.proof.map(clean).filter(Boolean);
+    var open = [];
+    var NONE = "Not answered yet.";
+    var sell = offer ? capFirst(offer) + "." + (price ? " Price: " + price + "." : "") : "";
+    if (!offer) open.push("What exactly do you sell? Say it in one plain sentence.");
+    if (!price) open.push("What does it cost, or what is the price range?");
+    if (!who) open.push("Who is the one real kind of person who buys? Think of someone who bought last month.");
+    if (!moment) open.push("What happens right before they search, call or walk in?");
+    if (!instead) open.push("What do they do today instead of choosing you?");
+    var whyLine = "";
+    if (why) { var wf = whyFragment(why, keepWords()); whyLine = (name ? name + " " : "") + (name ? wf : capFirst(wf)) + "."; }
+    else open.push("What is the concrete difference that makes people pick you over that alternative?");
+    if (!proof.length) open.push("What proof can you show: a number, a year count, a customer sentence word for word, a guarantee?");
+    if (!name) open.push("What is the business called?");
+    if (!t) open.push("Which business type fits best: local service, local venue, online shop, freelancer or agency, digital product or creator, or software or app?");
+    var post = t ? capFirst(t.channel) + ". (ASSUMED: suggested for this type of business.)" : "Not chosen yet. (ASSUMED)";
+    open.push("Where do you post now, and is that where your buyers are? The channel above is only a suggestion.");
+    var sound = "Not written yet. (ASSUMED: plain, friendly and specific.)";
+    open.push("How do you sound? Write two or three sentences the way you talk to a customer, or pick three words.");
+    var goal = t ? capFirst(t.ask) + " at [link, phone or address]. (ASSUMED)" : "Not chosen yet. (ASSUMED)";
+    open.push("What is the one action you want people to take this week, and where do they do it (link, phone or address)?");
+    var lines = [];
+    lines.push("# Business Profile: " + (name || "My business"));
+    lines.push("");
+    lines.push("Last updated: " + todayStr());
+    lines.push("");
+    lines.push("**What we sell:** " + (sell || NONE));
+    lines.push("");
+    lines.push("**Who buys:** " + (who ? capFirst(who) + "." : NONE));
+    lines.push("");
+    lines.push("**The moment they start looking:** " + (moment ? capFirst(moment) + "." : NONE));
+    lines.push("");
+    lines.push("**What they do today instead:** " + (instead ? capFirst(instead) + "." : NONE));
+    lines.push("");
+    lines.push("**Why they pick us:** " + (whyLine || NONE));
+    lines.push("");
+    lines.push("**Proof we can show:**");
+    if (proof.length) proof.forEach(function (x) { lines.push("- " + capFirst(x)); }); else lines.push("- " + NONE);
+    lines.push("");
+    lines.push("**Where we post:** " + post);
+    lines.push("");
+    lines.push("**How we sound:** " + sound);
+    lines.push("");
+    lines.push("**This week's goal:** " + goal);
+    lines.push("");
+    lines.push("**Business type:** " + (t ? t.name.toLowerCase() : "not chosen yet"));
+    lines.push("");
+    lines.push("**Still to find out:**");
+    open.forEach(function (q) { lines.push("- " + q); });
+    lines.push("");
+    return lines.join("\n");
+  }
+  function downloadProfile() {
+    var blob = new Blob([buildProfile()], { type: "text/markdown;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = el("a", { href: url, download: "business-profile.md", style: "display:none" });
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1000);
+  }
+
+  /* ---------- print sheet ---------- */
+  function buildPrintSheet(p, checks, score, bio) {
+    var ps = $("#printSheet");
+    ps.textContent = "";
+    ps.appendChild(el("h1", { text: p.name || "My business" }));
+    ps.appendChild(el("p", { class: "pmeta", text: "Positioning summary, " + todayStr() + (curType() ? ". Business type: " + curType().name.toLowerCase() + "." : ".") }));
+    function para(h, text) {
+      ps.appendChild(el("h2", { text: h }));
+      ps.appendChild(el("p", { text: text }));
+    }
+    para("One sentence", segsToText(sentenceSegs(p)));
+    ps.appendChild(el("h2", { text: "Headline and subline" }));
+    ps.appendChild(el("p", { class: "ph", text: segsToText(headlineSegs(p)) }));
+    ps.appendChild(el("p", { text: segsToText(sublineSegs(p)) }));
+    para("Short bio", bio ? bio + " (" + bio.length + " characters)" : "[add your business name and why people pick you]");
+    ps.appendChild(el("h2", { text: "You against the alternative" }));
+    var tb = el("table"), tbd = el("tbody");
+    tbd.appendChild(el("tr", null, [el("th", { scope: "row", text: "What they do today" }), el("td", { text: p.instead ? capFirst(p.instead) + "." : "[add in step 2]" })]));
+    tbd.appendChild(el("tr", null, [el("th", { scope: "row", text: "With you" }), el("td", { text: whyFull(p) || "[add in step 3]" })]));
+    var pc = el("td");
+    if (p.proof.length) { var u = el("ul"); p.proof.forEach(function (x) { u.appendChild(el("li", { text: capFirst(x) })); }); pc.appendChild(u); } else pc.textContent = "[add in step 3]";
+    tbd.appendChild(el("tr", null, [el("th", { scope: "row", text: "Your proof" }), pc]));
+    tb.appendChild(tbd); ps.appendChild(tb);
+    ps.appendChild(el("h2", { text: "Clarity score: " + score + " out of 100" }));
+    ps.appendChild(el("p", { class: "pcheck", text: checks.map(function (c) { return (c.ok ? "Pass: " : "Fix: ") + c.name; }).join(". ") + "." }));
+  }
+
+  /* ---------- reset ---------- */
+  function wireReset() {
+    var dlg = $("#resetDlg");
+    $("#resetBtn").addEventListener("click", function () {
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+      $("#rdNo").focus();
+    });
+    function close() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); $("#resetBtn").focus(); }
+    $("#rdNo").addEventListener("click", close);
+    $("#rdYes").addEventListener("click", function () {
+      try { localStorage.removeItem(KEY); } catch (e) { /* storage unavailable */ }
+      S = blank();
+      fillInputs(); syncTypeCards(); updateGuides();
+      if (dlg.close) dlg.close(); else dlg.removeAttribute("open");
+      go(0);
+      announce("All answers cleared.");
+    });
+    $("#toTop").addEventListener("click", function () { window.scrollTo(0, 0); $("#t4").focus({ preventScroll: true }); });
+  }
+
+  /* ---------- init ---------- */
+  function init() {
+    if (DEMO) loadDemo(); else load();
+    buildTypes();
+    buildRows();
+    buildProgress();
+    wireReset();
+    var nameIn = $("#f-name");
+    nameIn.addEventListener("input", function () { S.name = nameIn.value; save(); updateProgress(); });
+    fillInputs();
+    syncTypeCards();
+    updateGuides();
+    var first = S.step;
+    document.querySelectorAll(".step").forEach(function (s) { s.hidden = parseInt(s.getAttribute("data-step"), 10) !== first; });
+    if (first === 4) renderResults();
+    updateProgress();
+  }
+  init();
+})();
+</script>
+</body>
+</html>
